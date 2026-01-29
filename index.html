@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Online Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Welcome to Food Online Services</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="layout">
+    
+    <aside class="sidebar">
+        <h3>🛒 Cart</h3>
+        <ul id="cart-items">
+            <li>No items yet</li>
+        </ul>
+
+        <h3>📌 Quick Links</h3>
+        <ul class="side-links">
+            <div class="aside-links">
+                <li><a href="#apples">Apples</a></li>
+                <li><a href="#bananas">Bananas</a></li>
+                <li><a href="#oranges">Oranges</a></li>
+                <li><a href="#mangoes">Mangoes</a></li>
+                <li><a href="#grapes">Grapes</a></li>
+                <li><a href="#strawberries">Strawberries</a></li>
+                <li><a href="#pineapples">Pineapples</a></li>
+                <li><a href="#watermelons">Watermelons</a></li>
+                <li><a href="#kiwis">Kiwis</a></li>
+                <li><a href="#cherries">Cherries</a></li>
+                <li><a href="#peaches">Peaches</a></li>
+                <li><a href="#pears">Pears</a></li>
+                <li><a href="#amala">Amala</a></li>
+                <li><a href="#blueberry">Blue berry</a></li>
+                <li><a href="#blackberry">Black berry</a></li>
+            </div>
+        
+        </ul>
+    </aside>
+
+
+    <main class="content">
+
+        <h2>Available Products</h2>
+
+
+
+        <section class="products">
+
+            <article id="apples">
+                <h3>Apples</h3>
+                <img src="images.jpeg" alt="Apples">
+                <p>Price: Rs.50 per 1kg</p>
+                <button onclick="addToCart('Apples', 50)">Add to Cart</button>
+            </article>
+
+            <article id="bananas">
+                <h3>Bananas</h3>
+                <img src="banana.jpeg" alt="Bananas">
+                <p>Price: Rs.60 per dozen</p>
+                <button onclick="addToCart('Bananas', 60)">Add to Cart</button>
+            </article>
+
+            <article id="oranges">
+                <h3>Oranges</h3>
+                <img src="orange.jpeg" alt="Oranges">
+                <p>Price: Rs.60 per 1kg</p>
+                <button onclick="addToCart('Oranges', 60)">Add to Cart</button>
+            </article>
+
+            <article id="mangoes">
+                <h3>Mangoes</h3>
+                <img src="mango.jpeg" alt="Mangoes">
+                <p>Price: Rs.100 per 1kg</p>
+                <button onclick="addToCart('Mangoes', 100)">Add to Cart</button>
+            </article>
+
+            <article id="grapes">
+                <h3>Grapes</h3>
+                <img src="grapes.jpeg" alt="Grapes">
+                <p>Price: Rs.80 per 1kg</p>
+                <button onclick="addToCart('Grapes', 80)">Add to Cart</button>
+            </article>
+
+            <article id="strawberries">
+                <h3>Strawberries</h3>
+                <img src="straw berry.jpeg" alt="Strawberries">
+                <p>Price: Rs.150 per 500g</p>
+                <button onclick="addToCart('Strawberries', 150)">Add to Cart</button>
+            </article>
+
+            <article id ="pineapples">
+                <h3>Pineapples</h3>
+                <img src="pineapples.jpeg" alt="Pineapples">
+                <p>Price: Rs.90 each</p>
+                <button onclick="addToCart('Pineapples', 90)">Add to Cart</button>
+            </article>
+
+            <article id ="watermelons">
+                <h3>Watermelons</h3>
+                <img src="watermelon.jpeg" alt="Watermelons">
+                <p>Price: Rs.40 per kg</p>
+                <button onclick="addToCart('Watermelons', 40)">Add to Cart</button>
+            </article>
+
+            <article id ="kiwis">
+                <h3>Kiwis</h3>
+                <img src="kiwi.jpeg" alt="Kiwis">
+                <p>Price: Rs.120 per 500g</p>
+                <button onclick="addToCart('Kiwis', 120)">Add to Cart</button>
+            </article>
+
+            <article id ="cherries">
+                <h3>Cherries</h3>
+                <img src="cherry.jpeg" alt="Cherries">
+                <p>Price: Rs.200 per 500g</p>
+                <button onclick="addToCart('Cherries', 200)">Add to Cart</button>
+            </article>
+
+            <article id ="peaches">
+                <h3>Peaches</h3>
+                <img src="peach.jpeg" alt="Peaches">
+                <p>Price: Rs.130 per kg</p>
+                <button onclick="addToCart('Peaches', 130)">Add to Cart</button>
+            </article>
+
+            <article id ="pears">
+                <h3>Pears</h3>
+                <img src="pear.jpeg" alt="Pears">
+                <p>Price: Rs.70 per kg</p>
+                <button onclick="addToCart('Pears', 70)">Add to Cart</button>
+            </article>
+
+            <article id ="amala">
+                <h3>Amala</h3>
+                <img src="amala.jpeg" alt="Amala">
+                <p>Price: Rs.40 per kg</p>
+                <button onclick="addToCart('Amala', 90)">Add to Cart</button>
+            </article>
+            
+            <article id ="blueberry">
+                <h3>Blue berry</h3>
+                <img src="blueberry.jpeg" alt="blue berry">
+                <p>Price: Rs.180 per 500g</p>
+                <button onclick="addToCart('blue berry', 180)">Add to Cart</button>
+            </article>
+
+            <article id ="blackberry">
+                <h3>Black berry</h3>
+                <img src="blackberry.jpeg" alt="black berry">
+                <p>Price: Rs.160 per 500g</p>
+                <button onclick="addToCart('black berry', 160)">Add to Cart</button>
+            </article>
+        </section>
+        <br><br>
+         <h2 style="padding-right: 70%;">Fruit Comparison</h2>
+
+        <section class="comparison-section">
+            <table class="comparison-table">
+                <tr style="background-color: #e67e22;">
+                    <th>Fruit</th>
+                    <th>Price per kg (Rs.)</th>
+                    <th>Calories per 100g</th>
+                    <th>Vitamins</th>
+                </tr>
+                <tr>
+                    <td>Apples</td>
+                    <td>50</td>
+                    <td>52</td>
+                    <td>A, C</td>
+                </tr>
+                <tr>
+                    <td>Bananas</td>
+                    <td>60</td>
+                    <td>89</td>
+                    <td>B6, C</td>
+                </tr>
+                <tr>
+                    <td>Oranges</td>
+                    <td>60</td>
+                    <td>47</td>
+                    <td>C, A</td>
+                </tr>
+                <tr>
+                    <td>Mangoes</td>
+                    <td>100</td>
+                    <td>60</td>
+                    <td>A, C, E</td>
+                </tr>
+                <tr>
+                    <td>Grapes</td>
+                    <td>80</td>
+                    <td>69</td>
+                    <td>C, K</td>
+                </tr>
+                <tr>
+                    <td>Strawberries</td>
+                    <td>150</td>
+                    <td>32</td>
+                    <td>C, Manganese</td>
+                </tr>
+                <tr>
+                    <td>Pineapples</td>
+                    <td>90</td>
+                    <td>50</td>
+                    <td>C, B6</td>
+                </tr>
+                <tr>
+                    <td>Watermelons</td>
+                    <td>40</td>
+                    <td>30</td>
+                    <td>A, C</td>
+                </tr>
+                <tr>   
+                    <td>Kiwis</td>
+                    <td>120</td>
+                    <td>61</td>
+                    <td>C, K, E</td>    
+                </tr>
+                <tr>
+                    <td>Cherries</td>
+                    <td>200</td>
+                    <td>50</td>
+                    <td>A, C</td>
+                </tr>
+                <tr>
+                    <td>Peaches</td>
+                    <td>130</td>
+                    <td>39</td>
+                    <td>A, C</td>
+                </tr>
+                <tr>
+                    <td>Pears</td>
+                    <td>70</td>
+                    <td>57</td>
+                    <td>C, K</td>
+                </tr>
+            </table>
+
+    </main>
+</div>
+
+<footer>
+    <p>&copy; 2026 Food Online Services</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+    
